@@ -46,6 +46,12 @@ All icons used in the template are SVGs, providing a nice look for every resolut
 
 A script named `initpost.sh` (add link here) is provided to make it easier to create posts by command line.
 
+In the project directory, just run:
+
+```
+$ ./initpost.sh -c "New post title"
+```
+
 ## Tags page
 
 All tags are gathered in a single page where visitors can find the blog posts separate by its tags.
