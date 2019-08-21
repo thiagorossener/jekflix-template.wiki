@@ -4,7 +4,7 @@ _Jekflix Template 2.0_ comes with new features to help you create/edit/share con
 
 Located in the top right corner of the template, the search component looks for post titles, categories and tags. It's a simple search for static websites.
 
-![Search Box Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566424423/search-screenshot_zcbzuo.jpg)
+![Search Box Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566426001/search-screenshot_sc5edu.jpg)
 
 ## Estimated Reading Time
 
@@ -22,7 +22,7 @@ It also shows a reading progress bar based on the reading time and the scroll po
 
 For posts released up to 7 days before the current date, a tag where reads "New Post" is attached to them in the home page.
 
-(images comes here)
+![New Post Tag Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566425920/new-post-tag-screenshot_nyuycr.jpg)
 
 
 ## Load images on demand
