@@ -38,7 +38,9 @@ The template menu is hidden by default and pushes the content to the right when 
 
 ## SVG icons
 
-All icons used in the template are SVGs, providing a nice look.
+All icons used in the template are SVGs, providing a nice look for every resolution.
+
+![Template Icons](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566427250/icons-screenshot_uhk80e.jpg)
 
 ## Shell script to create posts
 
