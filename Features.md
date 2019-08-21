@@ -73,7 +73,7 @@ To turn on/off this feature, change the value `show_hero` to `true/false` from t
 
 Example:
 
-```
+```yaml
 # site.yml
 show_hero: true
 ```
@@ -86,7 +86,7 @@ To add pagination, you need to say how many posts should appear per page in the 
 
 Example:
 
-```
+```yaml
 # site.yml
 paginate: 12
 ```
@@ -97,7 +97,7 @@ As many people has asked, Jekflix Template 2.0 adds an optional sidebar to posts
 
 Example:
 
-```
+```yaml
 # post.yml
 two_columns_layout: true
 ```
@@ -108,7 +108,7 @@ You can also boost your advertising by paginating posts. To do that, set the var
 
 Example:
 
-```
+```markdown
 # 2019-08-20-ten-skills-you-need-to-have-to-become-a-good-developer.md
 ---
 ...
@@ -139,14 +139,14 @@ In the `posts.yml` file (add link here), set the `show_modal_on_exit` property t
 
 Example:
 
-```
+```yaml
 # posts.yml
 show_modal_on_exit: true
 ```
 
 You can also add it when the visitor reaches the bottom of the page:
 
-```
+```yaml
 # posts.yml
 show_modal_on_finish_post: true
 ```
