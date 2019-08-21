@@ -16,7 +16,7 @@ Every post shows an estimated reading time above its title, the minutes are calc
 
 It also shows a reading progress bar based on the reading time and the scroll position in the page.
 
-(image comes here)
+![Reading Progress Bar Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566425470/progress-bar-screenshot_gem7xb.jpg)
 
 ## "New Post" tag
 
