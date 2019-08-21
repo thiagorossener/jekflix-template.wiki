@@ -1,10 +1,10 @@
-Jekflix Template 2.0 comes with a bunch of features that help you create/edit/share content and provide a nice experience for your blog visitor.
-
-Here are the current features:
+_Jekflix Template 2.0_ comes with new features to help you create/edit/share content and provide a nice experience for your blog visitor.
 
 ## Live Search
 
-Located in the top right corner of the template, the search component looks for post title, categories and tags. It's a simple search for static websites.
+Located in the top right corner of the template, the search component looks for post titles, categories and tags. It's a simple search for static websites.
+
+![Search Box Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566424423/search-screenshot_zcbzuo.jpg)
 
 ## Estimated Reading Time
 
