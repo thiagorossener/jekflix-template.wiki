@@ -34,6 +34,8 @@ To improve performance in the home page, only the posts above the fold are loade
 
 The template menu is hidden by default and pushes the content to the right when open.
 
+![Menu Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566426941/menu-screenshot_qsoz1z.jpg)
+
 ## SVG icons
 
 All icons used in the template are SVGs, providing a nice look.
