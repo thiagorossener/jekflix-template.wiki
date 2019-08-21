@@ -10,7 +10,7 @@ Located in the top right corner of the template, the search component looks for 
 
 Every post shows an estimated reading time above its title, the minutes are calculated based on an average reader speed.
 
-![Estimated Reading Time Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566424968/minutes-to-read-screenshot_dkxqkd.jpg)
+![Estimated Reading Time Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566426097/minutes-to-read-screenshot_akvu69.jpg)
 
 ## Reading Progress Bar
 
@@ -24,10 +24,11 @@ For posts released up to 7 days before the current date, a tag where reads "New 
 
 ![New Post Tag Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566425920/new-post-tag-screenshot_nyuycr.jpg)
 
-
 ## Load images on demand
 
 To improve performance in the home page, only the posts above the fold are loaded initially. The next posts are loaded when scrolling down as needed.
+
+![Loading Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566426573/loading-screenshot_akchmx.jpg)
 
 ## Push Menu
 
