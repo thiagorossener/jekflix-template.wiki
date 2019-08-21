@@ -8,7 +8,9 @@ Located in the top right corner of the template, the search component looks for 
 
 ## Estimated Reading Time
 
-Every post shows an estimated reading time above its title, the minutes are calculates based on an average reader speed.
+Every post shows an estimated reading time above its title, the minutes are calculated based on an average reader speed.
+
+![Estimated Reading Time Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566424968/minutes-to-read-screenshot_dkxqkd.jpg)
 
 ## Reading Progress Bar
 
