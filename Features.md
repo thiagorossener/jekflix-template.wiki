@@ -56,21 +56,39 @@ $ ./initpost.sh -c "New post title"
 
 All tags are gathered in a single page where visitors can find the blog posts separate by its tags.
 
+![Tags Page Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566428847/tags-page-screenshot_cxqkzr.jpg)
+
+Check it out [here](https://jekflix.rossener.com/tags/).
+
 ## About page
 
 An About page is provided by default, you can delete it at any moment.
+
+![About Page Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566428847/about-page-screenshot_ajxld0.jpg)
+
+Check it out [here](https://jekflix.rossener.com/about/).
 
 ## Contact page
 
 A contact form created with Vue is present in the template, so you don't have to do it from scratch.
 
+![Contact Page Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566428848/contact-page-screenshot_uzgq2c.jpg)
+
+Check it out [here](https://jekflix.rossener.com/contact/).
+
 ## 404 error page
 
 The template also handles 404 errors already.
 
+![404 Page Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566429004/404-screenshot_g0dpx3.jpg)
+
+Check it out [here](https://jekflix.rossener.com/404/).
+
 ## Feed RSS
 
 A feed file is automatically generated on every build.
+
+Check it out a sample [here](https://jekflix.rossener.com/feed.xml).
 
 ## Disqus
 
