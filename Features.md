@@ -130,25 +130,9 @@ To break your posts into different pages, see the [docs](https://github.com/thia
 
 ## "Before you go" modal (optional)
 
-To keep visitors interested in your content, you can show them some posts recommendations before they leave the page.
+To keep visitors interested in your content, you can show them some posts recommendations before they leave the page or/and they reach the post end.
 
-In the `posts.yml` file (add link here), set the `show_modal_on_exit` property to `true`:
-
-Example:
-
-```yaml
-# posts.yml
-show_modal_on_exit: true
-```
-
-You can also add it when the visitor reaches the post end:
-
-```yaml
-# posts.yml
-show_modal_on_finish_post: true
-```
-
-The modal looks like:
+See the [docs](https://github.com/thiagorossener/jekflix-template/wiki/settings#show_modal_on_exit-boolean) for more information.
 
 ![Modal screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566478245/before-you-go-screenshot_prrplk.jpg)
 
