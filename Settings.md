@@ -1,8 +1,8 @@
-The website settings are found in the `src/yml`.
+The website settings can be found in the `src/yml`.
 
 # Site
 
-The general settings are found in the `site.yml` file (add link here).
+The general settings can be found in the `site.yml` file (add link here).
 
 #### `name (string)`
 
@@ -98,6 +98,62 @@ show_hero: false
 ![Home page without hero screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566477862/page-without-hero-screenshot_gobnva.jpg)
 
 # Social
+
+The social settings can be found in the `social` file (add link here). Social media icons appear in the footer of every page.
+
+#### `github_username (string)`
+
+Set the GitHub username for the website.
+
+```yaml
+# social.yml
+github_username: github_username
+```
+
+#### `facebook_username (string)`
+
+Set the Facebook username for the website.
+
+```yaml
+# social.yml
+facebook_username: facebook_username
+```
+
+#### `twitter_username (string)`
+
+Set the Twitter username for the website.
+
+```yaml
+# social.yml
+twitter_username: twitter_username
+```
+
+#### `instagram_username (string)`
+
+Set the Instagram username for the website.
+
+```yaml
+# social.yml
+instagram_username: instagram_username
+```
+
+#### `linkedin_username (string)`
+
+Set the LinkedIn username for the website.
+
+```yaml
+# social.yml
+linkedin_username: linkedin_username
+```
+
+#### `medium_username (string)`
+
+Set the Medium username for the website.
+
+```yaml
+# social.yml
+medium_username: medium_username
+```
 
 # Theme
 
