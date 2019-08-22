@@ -6,4 +6,4 @@
   * [Theme](https://github.com/thiagorossener/jekflix-template/wiki/settings#theme)
   * [Posts](https://github.com/thiagorossener/jekflix-template/wiki/settings#posts)
   * [Advanced](https://github.com/thiagorossener/jekflix-template/wiki/settings#advanced)
-* [Post Front Matter](https://github.com/thiagorossener/jekflix-template/wiki/Post)
+* [Post Front Matter](https://github.com/thiagorossener/jekflix-template/wiki/post)
