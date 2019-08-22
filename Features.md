@@ -158,7 +158,7 @@ By default, all posts show a post recommendation when visitor reaches the end of
 
 This feature is supposed to be similar to the Netflix recommendation when you finish a movie or serie episode.
 
-## SEO optmized
+## SEO
 
 All posts have meta tags and descriptions, besides JSON-LD, which is recommended by Google and can boost your position on search engines.
 
