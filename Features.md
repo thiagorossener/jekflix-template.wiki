@@ -20,7 +20,6 @@ _Jekflix Template 2.0_ comes with new features to help you create/edit/share con
 - [Paginated posts](https://github.com/thiagorossener/jekflix-template/wiki/Features#paginated-posts) *(optional)*
 - ["Before you go" modal](https://github.com/thiagorossener/jekflix-template/wiki/Features#before-you-go-modal) *(optional)*
 - [Post recommendation](https://github.com/thiagorossener/jekflix-template/wiki/Features#post-recommendation)
-- [SEO](https://github.com/thiagorossener/jekflix-template/wiki/Features#seo)
 - [Netlify CMS ready](https://github.com/thiagorossener/jekflix-template/wiki/Features#netlify-cms-ready)
 
 ## Live Search
@@ -180,12 +179,6 @@ By default, all posts show a post recommendation when visitor reaches the end of
 ![Recommendation Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566478555/recommendation-screenshot_wzhchs.jpg)
 
 This feature is supposed to be similar to the Netflix recommendation when you finish a movie or serie episode.
-
-## SEO
-
-All posts have meta tags and descriptions, besides JSON-LD, which is recommended by Google and can boost your position on search engines.
-
-Also, all posts are ready to be shared on social media, which means they will have their respective images and titles added to the sharing snippet.
 
 ## Netlify CMS ready
 
