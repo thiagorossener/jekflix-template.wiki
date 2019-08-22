@@ -1,4 +1,4 @@
-_Jekflix Template 2.0_ comes with new features to help you create/edit/share content and provide a nice experience for your blog visitor.
+_Jekflix Template 2.0_ comes with new features to help you create/edit/share content and provide a nice experience for visitors.
 
 ## Live Search
 
@@ -56,7 +56,7 @@ $ ./initpost.sh -c "New post title"
 
 All tags are gathered in a single page where visitors can find the blog posts separate by its tags.
 
-![Tags Page Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566428847/tags-page-screenshot_cxqkzr.jpg)
+![Tags Page Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566430436/tags-page-screenshot_eeyyt8.jpg)
 
 Check it out [here](https://jekflix.rossener.com/tags/).
 
@@ -64,7 +64,7 @@ Check it out [here](https://jekflix.rossener.com/tags/).
 
 An About page is provided by default, you can delete it at any moment.
 
-![About Page Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566428847/about-page-screenshot_ajxld0.jpg)
+![About Page Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566430703/about-page-screenshot_rgchze.jpg)
 
 Check it out [here](https://jekflix.rossener.com/about/).
 
@@ -72,7 +72,7 @@ Check it out [here](https://jekflix.rossener.com/about/).
 
 A contact form created with Vue is present in the template, so you don't have to do it from scratch.
 
-![Contact Page Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566428848/contact-page-screenshot_uzgq2c.jpg)
+![Contact Page Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566476192/contact-page-screenshot_efux2y.jpg)
 
 Check it out [here](https://jekflix.rossener.com/contact/).
 
@@ -80,7 +80,7 @@ Check it out [here](https://jekflix.rossener.com/contact/).
 
 The template also handles 404 errors already.
 
-![404 Page Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566429004/404-screenshot_g0dpx3.jpg)
+![404 Page Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566476323/404-page-screenshot_qiieyi.jpg)
 
 Check it out [here](https://jekflix.rossener.com/404/).
 
@@ -98,9 +98,9 @@ All you have to do is provide a `disqus_username` in the `site.yml` file (add li
 
 ## Featured post (optional)
 
-In the version 2.0 of the theme, there is the new capability of showing a featured post on top of the home page, like Netflix does with movies.
+In this 2.0 version, a hero lockup got added to the home page, like Netflix does with movies.
 
-To turn on/off this feature, change the value `show_hero` to `true/false` from the `site.yml` (add link here).
+To turn on/off this feature, change the value `show_hero` to `true/false` in the `site.yml` (add link here).
 
 Example:
 
@@ -111,9 +111,9 @@ show_hero: true
 
 ## Home page pagination (optional)
 
-There are two ways to show the posts in the home page, the first is loading new posts when scrolling and the second one is adding pagination.
+There are two different options to show the posts in the home page, the first one is loading new posts when scrolling down and the second one is adding pagination.
 
-To add pagination, you need to say how many posts should appear per page in the `site.yml` file using the property `paginate` and passing a integer number.
+To add pagination, you need to set how many posts should appear per page in the `site.yml` file using the property `paginate` and passing an integer number.
 
 Example:
 
@@ -135,7 +135,7 @@ two_columns_layout: true
 
 ## Paginated posts (optional)
 
-You can also boost your advertising by paginating posts. To do that, set the variable `paginate` to `true` in your post and use the divider below where you want the post breaks into new pages.
+You can also boost your advertising views by paginating posts. To do that, set the property `paginate` to `true` in your post and use the divider `--page-break--` where you want to break it into new pages.
 
 Example:
 
@@ -152,15 +152,11 @@ Skill 1
 --page-break--
 
 Skill 2
-
---page-break--
-
-Skill 3
 ```
 
-In the above example, the pages will show a navigation bar like this:
+It would look like this:
 
-(image comes here)
+![Paginated Page Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566430021/paginated-page-screenshot_zx4xjn.jpg)
 
 ## "Before you go" modal (optional)
 
