@@ -206,4 +206,59 @@ texts: "#333333"
 
 # Posts
 
+#### `show_time_bar (boolean)`
+
+Show/hide the reading progress bar. It accepts the values `true` or `false`.
+
+```yaml
+# posts.yml
+show_time_bar: true
+```
+
+![Reading Progress Bar Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566425470/progress-bar-screenshot_gem7xb.jpg)
+
+#### `show_modal_on_exit (boolean)`
+
+Show/hide recommendation modal when visitor is leaving the page. It accepts the values `true` or `false`.
+
+```yaml
+# posts.yml
+show_modal_on_exit: false
+```
+
+![Modal screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566478245/before-you-go-screenshot_prrplk.jpg)
+
+#### `show_modal_on_finish_post (boolean)`
+
+Show/hide recommendation modal when visitor reaches the end of the post. It accepts the values `true` or `false`.
+
+```yaml
+# posts.yml
+show_modal_on_finish_post: false
+```
+
+![Modal screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566478245/before-you-go-screenshot_prrplk.jpg)
+
+#### `two_columns_layout (boolean)`
+
+Switch posts layout between one and two column. It accepts the values `true` or `false`.
+
+Example with two columns:
+
+```yaml
+# posts.yml
+two_columns_layout: true
+```
+
+![Post with two columns screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566476793/two-columns-screenshot_phumrl.jpg)
+
+Example with one column:
+
+```yaml
+# posts.yml
+two_columns_layout: false
+```
+
+![Post with one column screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566476792/one-column-screenshot_m1k0xt.jpg)
+
 # Advanced
