@@ -229,8 +229,20 @@ Also, all posts are ready to be shared on social media, which means they will ha
 
 ## Netlify CMS ready
 
-The newest addition to the Jekflix Template 2.0 is the Netlify CMS integration. If you deploy your blog into [Netlify](https://www.netlify.com) and go through [some steps](https://www.netlifycms.org/docs/add-to-your-site/#enable-identity-and-git-gateway), you won't need to create/edit posts using text editors anymore.
+The newest addition to the Jekflix Template 2.0 is the Netlify CMS integration.
 
-Using Netlify CMS allows you to change every aspect of your blog with some clicks by accessing `yourdomain.com/admin`, here are some screenshots:
+If you deploy your blog into [Netlify](https://www.netlify.com) and go through [some steps](https://www.netlifycms.org/docs/add-to-your-site/#enable-identity-and-git-gateway), you will be able to create/edit posts using an editor, access a workflow panel and change every aspect of your blog with some clicks.
 
-(image comes here)
+To access the Netlify CMS, just go to `yourdomain.com/admin`.
+
+Here are some screenshots:
+
+![Netlify CMS post list screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566479287/netlify-page-1_a0qezm.jpg)
+
+![Netlify CMS post edition screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566479287/netlify-page-2_aupygb.jpg)
+
+![Netlify CMS workflow screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566479287/netlify-page-3_bj5sks.jpg)
+
+![Netlify CMS site settings screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566479287/netlify-page-4_ycfqdp.jpg)
+
+![Netlify CMS theme settings screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566479287/netlify-page-5_k6dan9.jpg)
