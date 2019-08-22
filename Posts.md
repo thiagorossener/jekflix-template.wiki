@@ -1,0 +1,22 @@
+Here your will find the properties to add into your post front matter.
+
+#### `paginate (boolean)`
+
+To break your post into pages, set the property `paginate` to `true` and use the divider `--page-break--` where you want to break it.
+
+```markdown
+Example:
+
+# 2019-08-20-ten-skills-you-need-to-have-to-become-a-good-developer.md
+---
+...
+paginate: true
+...
+---
+
+Skill 1
+
+--page-break--
+
+Skill 2
+```
