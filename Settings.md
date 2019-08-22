@@ -2,7 +2,7 @@ The website settings can be found in the `src/yml`.
 
 # Site
 
-The general settings can be found in the `site.yml` file (add link here).
+The general settings can be found in the `src/yml/site.yml` file (add link here).
 
 #### `name (string)`
 
@@ -110,7 +110,7 @@ paginate: 12
 
 # Social
 
-The social settings can be found in the `social` file (add link here). Social media icons appear in the footer of every page.
+The social settings can be found in the `src/yml/social` file (add link here). Social media icons appear in the footer of every page.
 
 #### `github_username (string)`
 
@@ -168,7 +168,7 @@ medium_username: medium_username
 
 # Theme
 
-The theme settings can be found in the `theme.yml` file (add link here).
+The theme settings can be found in the `src/yml/theme.yml` file (add link here).
 
 #### `themeColor (hexadecimal)`
 
@@ -216,6 +216,8 @@ texts: "#333333"
 ```
 
 # Posts
+
+The posts settings can be found in the `src/yml/posts.yml` file (add link here).
 
 #### `show_time_bar (boolean)`
 
@@ -273,3 +275,41 @@ two_columns_layout: false
 ![Post with one column screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566476792/one-column-screenshot_m1k0xt.jpg)
 
 # Advanced
+
+The advanced settings can be found in the `src/yml/advanced.yml` file (add link here).
+
+#### `baseurl (string)`
+
+Set the subpath of your site, e.g. `/blog`.
+
+```yaml
+# advanced.yml
+baseurl: ""
+```
+
+#### `url (string)`
+
+Set the base hostname and protocol for your site, e.g. `https://rossener.com`
+
+```yaml
+# advanced.yml
+url: ""
+```
+
+#### `google_analytics (string)`
+
+Set your Google Analytics [tracking ID](https://www.youtube.com/watch?v=Mtzl4tkVdbI).
+
+```yaml
+# advanced.yml
+google_analytics: "UA-XXXXXXXX-X"
+```
+
+#### `language (string)`
+
+Set your website language. It's used for SEO purposes (e.g. `pt-BR`, `en`, `es`, `fr`)
+
+```yaml
+# advanced.yml
+language: "en"
+```
