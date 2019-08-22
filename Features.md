@@ -92,7 +92,7 @@ A feed file is automatically generated on every build.
 
 Check it out a sample [here](https://jekflix.rossener.com/feed.xml).
 
-## Disqus
+## Disqus (optional)
 
 Jekflix Template implements the Disqus plugin, allowing visitors to comment in posts.
 
