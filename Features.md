@@ -217,7 +217,7 @@ The modal looks like:
 
 By default, all posts show a post recommendation when visitor reaches the end of the article, like:
 
-(image comes here)
+![Recommendation Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566478555/recommendation-screenshot_wzhchs.jpg)
 
 This feature is supposed to be similar to the Netflix recommendation when you finish a movie or serie episode.
 
