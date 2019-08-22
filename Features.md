@@ -124,7 +124,7 @@ To show/hide the sidebar, see the [docs](https://github.com/thiagorossener/jekfl
 
 You can also boost your advertising views by paginating posts.
 
-To break your posts into different pages, see the docs.
+To break your posts into different pages, see the [docs](https://github.com/thiagorossener/jekflix-template/wiki/Post#paginate-boolean).
 
 ![Paginated Page Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566430021/paginated-page-screenshot_zx4xjn.jpg)
 
