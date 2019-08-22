@@ -12,11 +12,20 @@ Every post shows an estimated reading time above its title, the minutes are calc
 
 ![Estimated Reading Time Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566426097/minutes-to-read-screenshot_akvu69.jpg)
 
-## Reading Progress Bar
+## Reading Progress Bar (optional)
 
 It also shows a reading progress bar based on the reading time and the scroll position in the page.
 
 ![Reading Progress Bar Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566425470/progress-bar-screenshot_gem7xb.jpg)
+
+You can show/hide the time bar by switching the property `show_time_bar` between `true` or `false` in the `posts.yml` file (add link here).
+
+Example:
+
+```yaml
+# posts.yml
+show_time_bar: true
+```
 
 ## "New Post" tag
 
@@ -92,7 +101,7 @@ Check it out a sample [here](https://jekflix.rossener.com/feed.xml).
 
 ## Disqus
 
-Jekflix Template implements the Disqus plugin, allowing visitors to comment in your posts.
+Jekflix Template implements the Disqus plugin, allowing visitors to comment in posts.
 
 All you have to do is provide a `disqus_username` in the `site.yml` file (add link here).
 
@@ -102,12 +111,23 @@ In this 2.0 version, a hero lockup got added to the home page, like Netflix does
 
 To turn on/off this feature, change the value `show_hero` to `true/false` in the `site.yml` (add link here).
 
-Example:
+Example with hero:
 
 ```yaml
 # site.yml
 show_hero: true
 ```
+
+![Page with hero screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566477681/page-with-hero-screenshot_ixyjzp.jpg)
+
+Example without hero:
+
+```yaml
+# site.yml
+show_hero: false
+```
+
+![Page without hero screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566477862/page-without-hero-screenshot_gobnva.jpg)
 
 ## Home page pagination (optional)
 
@@ -124,18 +144,29 @@ paginate: 12
 
 ## Posts sidebar (optional)
 
-As many people has asked, Jekflix Template 2.0 adds an optional sidebar to posts. To show/hide the sidebar, change the property `two_columns_layout` in the `post.yml` file (add link here).
+As many people has asked for, Jekflix Template 2.0 adds an optional sidebar to posts. To show/hide the sidebar, change the property `two_columns_layout` in the `posts.yml` file (add link here).
 
-Example:
+Example with two columns:
 
 ```yaml
-# post.yml
+# posts.yml
 two_columns_layout: true
 ```
 
+![Post with two columns screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566476793/two-columns-screenshot_phumrl.jpg)
+
+Example with one column:
+
+```yaml
+# posts.yml
+two_columns_layout: false
+```
+
+![Post with one column screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566476792/one-column-screenshot_m1k0xt.jpg)
+
 ## Paginated posts (optional)
 
-You can also boost your advertising views by paginating posts. To do that, set the property `paginate` to `true` in your post and use the divider `--page-break--` where you want to break it into new pages.
+You can also boost your advertising views by paginating posts. To do that, set the property `paginate` to `true` in your post file and use the divider `--page-break--` where you want to break it into new pages.
 
 Example:
 
@@ -171,16 +202,16 @@ Example:
 show_modal_on_exit: true
 ```
 
-You can also add it when the visitor reaches the bottom of the page:
+You can also add it when the visitor reaches the post end:
 
 ```yaml
 # posts.yml
 show_modal_on_finish_post: true
 ```
 
-The moda looks like:
+The modal looks like:
 
-(image comes here)
+![Modal screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566478245/before-you-go-screenshot_prrplk.jpg)
 
 ## Post recommendation
 
