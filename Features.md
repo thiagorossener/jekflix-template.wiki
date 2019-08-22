@@ -43,7 +43,7 @@ It also shows a reading progress bar based on the reading time and the scroll po
 
 ![Reading Progress Bar Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566425470/progress-bar-screenshot_gem7xb.jpg)
 
-You can show/hide the time bar, see the [docs](https://github.com/thiagorossener/jekflix-template/wiki/settings#show_time_bar-boolean).
+You can show/hide the time bar, see the [docs](https://github.com/thiagorossener/jekflix-template/wiki/settings#show_time_bar).
 
 ## "New Post" tag
 
@@ -123,7 +123,7 @@ Check it out a sample [here](https://jekflix.rossener.com/feed.xml).
 
 Jekflix Template implements the Disqus plugin, allowing visitors to comment in posts.
 
-See the [docs](https://github.com/thiagorossener/jekflix-template/wiki/settings#disqus_username-string) to configure it.
+See the [docs](https://github.com/thiagorossener/jekflix-template/wiki/settings#disqus_username) to configure it.
 
 ## Featured post
 
@@ -131,7 +131,7 @@ See the [docs](https://github.com/thiagorossener/jekflix-template/wiki/settings#
 
 In this 2.0 version, a hero lockup got added to the home page, like Netflix does with movies.
 
-To turn on/off this feature, see the [docs](https://github.com/thiagorossener/jekflix-template/wiki/settings#show_hero-boolean).
+To turn on/off this feature, see the [docs](https://github.com/thiagorossener/jekflix-template/wiki/settings#show_hero).
 
 ![Page with hero screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566477681/page-with-hero-screenshot_ixyjzp.jpg)
 
@@ -141,7 +141,7 @@ To turn on/off this feature, see the [docs](https://github.com/thiagorossener/je
 
 There are two different options to show the posts in the home page, the first one is loading new posts when scrolling down and the second one is adding pagination.
 
-To add pagination, see the [docs](https://github.com/thiagorossener/jekflix-template/wiki/settings#paginate-integer).
+To add pagination, see the [docs](https://github.com/thiagorossener/jekflix-template/wiki/settings#paginate).
 
 ## Posts sidebar
 
@@ -149,7 +149,7 @@ To add pagination, see the [docs](https://github.com/thiagorossener/jekflix-temp
 
 As many people has asked for, Jekflix Template 2.0 adds an optional sidebar to posts.
 
-To show/hide the sidebar, see the [docs](https://github.com/thiagorossener/jekflix-template/wiki/settings#two_columns_layout-boolean).
+To show/hide the sidebar, see the [docs](https://github.com/thiagorossener/jekflix-template/wiki/settings#two_columns_layout).
 
 ![Post with two columns screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566476793/two-columns-screenshot_phumrl.jpg)
 
@@ -159,7 +159,7 @@ To show/hide the sidebar, see the [docs](https://github.com/thiagorossener/jekfl
 
 You can also boost your advertising views by paginating posts.
 
-To break your posts into different pages, see the [docs](https://github.com/thiagorossener/jekflix-template/wiki/Post#paginate-boolean).
+To break your posts into different pages, see the [docs](https://github.com/thiagorossener/jekflix-template/wiki/Post#paginate).
 
 ![Paginated Page Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566430021/paginated-page-screenshot_zx4xjn.jpg)
 
@@ -169,7 +169,7 @@ To break your posts into different pages, see the [docs](https://github.com/thia
 
 To keep visitors interested in your content, you can show them some posts recommendations before they leave the page or/and they reach the post end.
 
-See the [docs](https://github.com/thiagorossener/jekflix-template/wiki/settings#show_modal_on_exit-boolean) for more information.
+See the [docs](https://github.com/thiagorossener/jekflix-template/wiki/settings#show_modal_on_exit) for more information.
 
 ![Modal screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566478245/before-you-go-screenshot_prrplk.jpg)
 
