@@ -97,6 +97,17 @@ show_hero: false
 
 ![Home page without hero screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566477862/page-without-hero-screenshot_gobnva.jpg)
 
+#### `paginate (integer)`
+
+Add pagination to the home page.
+
+Set an integer > 0 to the amount of posts to show per page. Leave it blank if you don't want pagination.
+
+```yaml
+# site.yml
+paginate: 12
+```
+
 # Social
 
 The social settings can be found in the `social` file (add link here). Social media icons appear in the footer of every page.
