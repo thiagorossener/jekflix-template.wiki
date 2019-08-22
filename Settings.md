@@ -157,6 +157,53 @@ medium_username: medium_username
 
 # Theme
 
+The theme settings can be found in the `theme.yml` file (add link here).
+
+#### `themeColor (hexadecimal)`
+
+Default: ![#ff0a16](https://placehold.it/15/ff0a16/000000?text=+) `#FF0A16`
+
+```yaml
+# theme.yml
+themeColor: "#ff0a16"
+```
+
+#### `primaryDark (hexadecimal)`
+
+Default: ![#141414](https://placehold.it/15/141414/000000?text=+) `#141414`
+
+```yaml
+# theme.yml
+primaryDark: "#141414"
+```
+
+#### `accentDark (hexadecimal)`
+
+Default: ![#ffffff](https://placehold.it/15/ffffff/000000?text=+) `#FFFFFF`
+
+```yaml
+# theme.yml
+accentDark: "#ffffff"
+```
+
+#### `lightGray (hexadecimal)`
+
+Default: ![#f2f2f2](https://placehold.it/15/f2f2f2/000000?text=+) `#F2F2F2`
+
+```yaml
+# theme.yml
+lightGray: "#f2f2f2"
+```
+
+#### `texts (hexadecimal)`
+
+Default: ![#333333](https://placehold.it/15/333333/000000?text=+) `#333333`
+
+```yaml
+# theme.yml
+texts: "#333333"
+```
+
 # Posts
 
 # Advanced
