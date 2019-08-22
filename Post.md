@@ -20,3 +20,7 @@ Skill 1
 
 Skill 2
 ```
+
+It would look like:
+
+![Paginated Page Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566430021/paginated-page-screenshot_zx4xjn.jpg)
