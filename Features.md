@@ -18,14 +18,7 @@ It also shows a reading progress bar based on the reading time and the scroll po
 
 ![Reading Progress Bar Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566425470/progress-bar-screenshot_gem7xb.jpg)
 
-You can show/hide the time bar by switching the property `show_time_bar` between `true` or `false` in the `posts.yml` file (add link here).
-
-Example:
-
-```yaml
-# posts.yml
-show_time_bar: true
-```
+You can show/hide the time bar, see the [docs](https://github.com/thiagorossener/jekflix-template/wiki/settings#show_time_bar-boolean).
 
 ## "New Post" tag
 
@@ -103,89 +96,35 @@ Check it out a sample [here](https://jekflix.rossener.com/feed.xml).
 
 Jekflix Template implements the Disqus plugin, allowing visitors to comment in posts.
 
-All you have to do is provide a `disqus_username` in the `site.yml` file (add link here).
+See the [docs](https://github.com/thiagorossener/jekflix-template/wiki/settings#disqus_username-string) to configure it.
 
 ## Featured post (optional)
 
 In this 2.0 version, a hero lockup got added to the home page, like Netflix does with movies.
 
-To turn on/off this feature, change the value `show_hero` to `true/false` in the `site.yml` (add link here).
-
-Example with hero:
-
-```yaml
-# site.yml
-show_hero: true
-```
+To turn on/off this feature, see the [docs](https://github.com/thiagorossener/jekflix-template/wiki/settings#show_hero-boolean).
 
 ![Page with hero screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566477681/page-with-hero-screenshot_ixyjzp.jpg)
-
-Example without hero:
-
-```yaml
-# site.yml
-show_hero: false
-```
-
-![Page without hero screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566477862/page-without-hero-screenshot_gobnva.jpg)
 
 ## Home page pagination (optional)
 
 There are two different options to show the posts in the home page, the first one is loading new posts when scrolling down and the second one is adding pagination.
 
-To add pagination, you need to set how many posts should appear per page in the `site.yml` file using the property `paginate` and passing an integer number.
-
-Example:
-
-```yaml
-# site.yml
-paginate: 12
-```
+To add pagination, see the [docs](https://github.com/thiagorossener/jekflix-template/wiki/settings#paginate-integer).
 
 ## Posts sidebar (optional)
 
-As many people has asked for, Jekflix Template 2.0 adds an optional sidebar to posts. To show/hide the sidebar, change the property `two_columns_layout` in the `posts.yml` file (add link here).
+As many people has asked for, Jekflix Template 2.0 adds an optional sidebar to posts.
 
-Example with two columns:
-
-```yaml
-# posts.yml
-two_columns_layout: true
-```
+To show/hide the sidebar, see the [docs](https://github.com/thiagorossener/jekflix-template/wiki/settings#two_columns_layout-boolean).
 
 ![Post with two columns screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566476793/two-columns-screenshot_phumrl.jpg)
 
-Example with one column:
-
-```yaml
-# posts.yml
-two_columns_layout: false
-```
-
-![Post with one column screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566476792/one-column-screenshot_m1k0xt.jpg)
-
 ## Paginated posts (optional)
 
-You can also boost your advertising views by paginating posts. To do that, set the property `paginate` to `true` in your post file and use the divider `--page-break--` where you want to break it into new pages.
+You can also boost your advertising views by paginating posts.
 
-Example:
-
-```markdown
-# 2019-08-20-ten-skills-you-need-to-have-to-become-a-good-developer.md
----
-...
-paginate: true
-...
----
-
-Skill 1
-
---page-break--
-
-Skill 2
-```
-
-It would look like this:
+To break your posts into different pages, see the docs.
 
 ![Paginated Page Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566430021/paginated-page-screenshot_zx4xjn.jpg)
 
