@@ -4,7 +4,9 @@ The website settings can be found in the `src/yml`.
 
 The general settings can be found in the `src/yml/site.yml` file (add link here).
 
-#### `name (string)`
+#### `name`
+
+Type: *string*
 
 The website name will appear in several places, the most important one is at the header.
 
@@ -15,7 +17,9 @@ Example:
 name: Jekflix
 ```
 
-#### `title (string)`
+#### `title`
+
+Type: *string*
 
 The website title is used for SEO purposes and set the home page title.
 
@@ -26,7 +30,9 @@ Example:
 title: Jekflix | A blog theme for Jekyll
 ```
 
-#### `description (string)`
+#### `description`
+
+Type: *string*
 
 The website description is used for SEO purposes only.
 
@@ -37,7 +43,9 @@ Example:
 description: Jekflix is a template for Jekyll inspired by Netflix and made by Thiago Rossener.
 ```
 
-#### `tags (list)`
+#### `tags`
+
+Type: *list*
 
 The website tags are used as keywords for SEO purposes.
 
@@ -53,7 +61,9 @@ tags:
   - netlify
 ```
 
-#### `email (string)`
+#### `email`
+
+Type: *string*
 
 The email is used for the Contact page. Leave it blank in case you don't want a Contact page.
 
@@ -64,7 +74,9 @@ Example:
 email: youremail@xyz.com
 ```
 
-#### `disqus_username (string)`
+#### `disqus_username`
+
+Type: *string*
 
 Set your [Disqus](https://disqus.com) username to add comments to your posts. Leave it blank if you don't want enable comments.
 
@@ -75,7 +87,9 @@ Example:
 disqus_username: disqus_username
 ```
 
-#### `show_hero (boolean)`
+#### `show_hero`
+
+Type: *boolean*
 
 Show/hide hero in the home page. It accepts the values `true` or `false`.
 
@@ -97,7 +111,9 @@ show_hero: false
 
 ![Home page without hero screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566477862/page-without-hero-screenshot_gobnva.jpg)
 
-#### `paginate (integer)`
+#### `paginate`
+
+Type: *integer*
 
 Add pagination to the home page.
 
@@ -112,7 +128,9 @@ paginate: 12
 
 The social settings can be found in the `src/yml/social` file (add link here). Social media icons appear in the footer of every page.
 
-#### `github_username (string)`
+#### `github_username`
+
+Type: *string*
 
 Set the GitHub username for the website.
 
@@ -121,7 +139,9 @@ Set the GitHub username for the website.
 github_username: github_username
 ```
 
-#### `facebook_username (string)`
+#### `facebook_username`
+
+Type: *string*
 
 Set the Facebook username for the website.
 
@@ -130,7 +150,9 @@ Set the Facebook username for the website.
 facebook_username: facebook_username
 ```
 
-#### `twitter_username (string)`
+#### `twitter_username`
+
+Type: *string*
 
 Set the Twitter username for the website.
 
@@ -139,7 +161,9 @@ Set the Twitter username for the website.
 twitter_username: twitter_username
 ```
 
-#### `instagram_username (string)`
+#### `instagram_username`
+
+Type: *string*
 
 Set the Instagram username for the website.
 
@@ -148,7 +172,9 @@ Set the Instagram username for the website.
 instagram_username: instagram_username
 ```
 
-#### `linkedin_username (string)`
+#### `linkedin_username`
+
+Type: *string*
 
 Set the LinkedIn username for the website.
 
@@ -157,7 +183,9 @@ Set the LinkedIn username for the website.
 linkedin_username: linkedin_username
 ```
 
-#### `medium_username (string)`
+#### `medium_username`
+
+Type: *string*
 
 Set the Medium username for the website.
 
@@ -170,7 +198,9 @@ medium_username: medium_username
 
 The theme settings can be found in the `src/yml/theme.yml` file (add link here).
 
-#### `themeColor (hexadecimal)`
+#### `themeColor`
+
+Type: *hexadecimal*
 
 Default: ![#ff0a16](https://placehold.it/15/ff0a16/000000?text=+) `#FF0A16`
 
@@ -179,7 +209,9 @@ Default: ![#ff0a16](https://placehold.it/15/ff0a16/000000?text=+) `#FF0A16`
 themeColor: "#ff0a16"
 ```
 
-#### `primaryDark (hexadecimal)`
+#### `primaryDark`
+
+Type: *hexadecimal*
 
 Default: ![#141414](https://placehold.it/15/141414/000000?text=+) `#141414`
 
@@ -188,7 +220,9 @@ Default: ![#141414](https://placehold.it/15/141414/000000?text=+) `#141414`
 primaryDark: "#141414"
 ```
 
-#### `accentDark (hexadecimal)`
+#### `accentDark`
+
+Type: *hexadecimal*
 
 Default: ![#ffffff](https://placehold.it/15/ffffff/000000?text=+) `#FFFFFF`
 
@@ -197,7 +231,9 @@ Default: ![#ffffff](https://placehold.it/15/ffffff/000000?text=+) `#FFFFFF`
 accentDark: "#ffffff"
 ```
 
-#### `lightGray (hexadecimal)`
+#### `lightGray`
+
+Type: *hexadecimal*
 
 Default: ![#f2f2f2](https://placehold.it/15/f2f2f2/000000?text=+) `#F2F2F2`
 
@@ -206,7 +242,9 @@ Default: ![#f2f2f2](https://placehold.it/15/f2f2f2/000000?text=+) `#F2F2F2`
 lightGray: "#f2f2f2"
 ```
 
-#### `texts (hexadecimal)`
+#### `texts`
+
+Type: *hexadecimal*
 
 Default: ![#333333](https://placehold.it/15/333333/000000?text=+) `#333333`
 
@@ -219,7 +257,9 @@ texts: "#333333"
 
 The posts settings can be found in the `src/yml/posts.yml` file (add link here).
 
-#### `show_time_bar (boolean)`
+#### `show_time_bar`
+
+Type: *boolean*
 
 Show/hide the reading progress bar. It accepts the values `true` or `false`.
 
@@ -230,7 +270,9 @@ show_time_bar: true
 
 ![Reading Progress Bar Screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566425470/progress-bar-screenshot_gem7xb.jpg)
 
-#### `show_modal_on_exit (boolean)`
+#### `show_modal_on_exit`
+
+Type: *boolean*
 
 Show/hide recommendation modal when visitor is leaving the page. It accepts the values `true` or `false`.
 
@@ -241,7 +283,9 @@ show_modal_on_exit: false
 
 ![Modal screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566478245/before-you-go-screenshot_prrplk.jpg)
 
-#### `show_modal_on_finish_post (boolean)`
+#### `show_modal_on_finish_post`
+
+Type: *boolean*
 
 Show/hide recommendation modal when visitor reaches the end of the post. It accepts the values `true` or `false`.
 
@@ -252,7 +296,9 @@ show_modal_on_finish_post: false
 
 ![Modal screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566478245/before-you-go-screenshot_prrplk.jpg)
 
-#### `two_columns_layout (boolean)`
+#### `two_columns_layout`
+
+Type: *boolean*
 
 Switch posts layout between one and two column. It accepts the values `true` or `false`.
 
@@ -278,7 +324,9 @@ two_columns_layout: false
 
 The advanced settings can be found in the `src/yml/advanced.yml` file (add link here).
 
-#### `baseurl (string)`
+#### `baseurl`
+
+Type: *string*
 
 Set the subpath of your site, e.g. `/blog`.
 
@@ -287,7 +335,9 @@ Set the subpath of your site, e.g. `/blog`.
 baseurl: ""
 ```
 
-#### `url (string)`
+#### `url`
+
+Type: *string*
 
 Set the base hostname and protocol for your site, e.g. `https://rossener.com`
 
@@ -296,7 +346,9 @@ Set the base hostname and protocol for your site, e.g. `https://rossener.com`
 url: ""
 ```
 
-#### `google_analytics (string)`
+#### `google_analytics`
+
+Type: *string*
 
 Set your Google Analytics [tracking ID](https://www.youtube.com/watch?v=Mtzl4tkVdbI).
 
@@ -305,7 +357,9 @@ Set your Google Analytics [tracking ID](https://www.youtube.com/watch?v=Mtzl4tkV
 google_analytics: "UA-XXXXXXXX-X"
 ```
 
-#### `language (string)`
+#### `language`
+
+Type: *string*
 
 Set your website language. It's used for SEO purposes (e.g. `pt-BR`, `en`, `es`, `fr`)
 
