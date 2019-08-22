@@ -1,6 +1,8 @@
+The website settings are found in the `src/yml`.
+
 # Site
 
-The website settings are in the `site.yml` file (add link here).
+The general settings are found in the `site.yml` file (add link here).
 
 #### `name (string)`
 
