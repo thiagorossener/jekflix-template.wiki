@@ -1,6 +1,8 @@
 Here your will find the properties to add into your post front matter.
 
-#### `paginate (boolean)`
+#### `paginate`
+
+Type: *boolean*
 
 To break your post into pages, set the property `paginate` to `true` and use the divider `--page-break--` where you want to break it.
 
