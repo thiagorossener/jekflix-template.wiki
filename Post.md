@@ -1,4 +1,20 @@
-Here your will find the properties to add into your post front matter.
+# Creating a post
+
+You can create posts manually or use the `initpost.sh` script to generate new posts automatically.
+
+To do so, in your project directory, just run:
+
+```
+./initpost.sh -c "Your Post Title"
+```
+
+The new file will be created in `_posts` with the format `YYYY-MM-DD-your-post-title.md`.
+
+# Front Matter properties
+
+If you don't know what it is, check the Jekyll [documentation](https://jekyllrb.com/docs/front-matter/).
+
+Below is a full list of front matter properties used in the template:
 
 #### `paginate`
 
