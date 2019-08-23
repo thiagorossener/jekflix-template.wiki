@@ -4,6 +4,6 @@
 
 (explain here that people need to run `gulp build`)
 
-# Integration with Netlify CMS
+# Integrate with Netlify CMS
 
 (explain here about Identity)
