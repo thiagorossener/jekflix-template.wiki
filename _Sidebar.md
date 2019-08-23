@@ -14,3 +14,6 @@
 * [Post](https://github.com/thiagorossener/jekflix-template/wiki/post)
   * [Creating a post](https://github.com/thiagorossener/jekflix-template/wiki/post#creating-a-post)
   * [Front Matter properties](https://github.com/thiagorossener/jekflix-template/wiki/post#front-matter-properties)
+* [Netlify CMS](https://github.com/thiagorossener/jekflix-template/wiki/netlify-cms)
+  * [Deploy with Netlify](https://github.com/thiagorossener/jekflix-template/wiki/netlify-cms#deploy-with-netlify)
+  * [Integration with Netlify CMS](https://github.com/thiagorossener/jekflix-template/wiki/netlify-cms#integration-with-netlify-cms)
