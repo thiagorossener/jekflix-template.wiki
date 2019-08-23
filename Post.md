@@ -12,13 +12,15 @@ The new file will be created in `_posts` with the format `YYYY-MM-DD-your-post-t
 
 # Front Matter properties
 
-If you don't know what it is, check the Jekyll [documentation](https://jekyllrb.com/docs/front-matter/).
-
-Below is a full list of front matter properties used in the template:
+If you don't know what it is, check the Jekyll [documentation](https://jekyllrb.com/docs/front-matter/). Below is a full list of front matter properties used in the template:
 
 #### `date`
 
 Type: *datetime*
+
+The post publishing date. Format: `YYYY-MM-DD hh:mm:ss`
+
+Example:
 
 ```yaml
 # _posts/2019-08-22-example.md
@@ -33,6 +35,8 @@ date: 2019-05-16 23:48:05
 
 Type: *string*
 
+The layout file that will be used. The template has only one valid layout for posts, which is `post`.
+
 ```yaml
 # _posts/2019-08-22-example.md
 ---
@@ -46,6 +50,10 @@ layout: post
 
 Type: *string*
 
+The post title.
+
+Example:
+
 ```yaml
 # _posts/2019-08-22-example.md
 ---
@@ -57,7 +65,13 @@ title: Welcome to the desert of the real
 
 #### `subtitle`
 
+*(Optional)*
+
 Type: *string*
+
+The post subtitle. It appears below the title.
+
+Example:
 
 ```yaml
 # _posts/2019-08-22-example.md
@@ -71,6 +85,10 @@ subtitle: Lorem ipsum dolor sit amet, consectetur adipisicing elit.
 #### `description`
 
 Type: *string*
+
+The post description. It's used in the home and category pages, in meta description tag for SEO purposes and for social media sharing.
+
+Example:
 
 ```yaml
 # _posts/2019-08-22-example.md
@@ -87,6 +105,14 @@ description: >-
 
 Type: *url*
 
+The featured image. It's used in the home and category pages and for social media sharing.
+
+**Tip:** Use a media server to provide images for your website, like [Cloudinary](https://cloudinary.com)
+
+*Obs: The recommended image resolution is 760x399*
+
+Example:
+
 ```yaml
 # _posts/2019-08-22-example.md
 ---
@@ -98,7 +124,17 @@ image: https://res.cloudinary.com/dm7h7e8xj/image/upload/v1559821647/theme6_qeeo
 
 #### `optimized_image`
 
+*(Optional*)
+
 Type: *url*
+
+The optimized featured image. Set a smaller image to appear in the home and category pages, they will load faster.
+
+In case there is no `optimized_image` set, the pages show the one in the `image` property.
+
+*Obs: The recommended image resolution is 380x200*
+
+Example:
 
 ```yaml
 # _posts/2019-08-22-example.md
@@ -113,6 +149,10 @@ optimized_image: https://res.cloudinary.com/dm7h7e8xj/image/upload/c_scale,w_380
 
 Type: *string*
 
+Only one category is allowed. Make sure to create a `<category>.md` file in `category` directory if it's a new one.
+
+Example:
+
 ```yaml
 # _posts/2019-08-22-example.md
 ---
@@ -125,6 +165,10 @@ category: blog
 #### `tags`
 
 Type: *list*
+
+A list of the post keywords. It's used in the home, category and tags pages, and as meta keywords for SEO purposes.
+
+Example:
 
 ```yaml
 # _posts/2019-08-22-example.md
@@ -139,7 +183,17 @@ tags:
 
 #### `author`
 
+*(Optional)*
+
 Type: *string*
+
+The post author. Set the author filename used in the `_authors` folder.
+
+Every time you create a new author, make sure to create a file in there too.
+
+Leave it blank if there is no author.
+
+Example:
 
 ```yaml
 # _posts/2019-08-22-example.md
@@ -151,6 +205,8 @@ author: thiagorossener
 ```
 
 #### `paginate`
+
+*(Optional)*
 
 Type: *boolean*
 
