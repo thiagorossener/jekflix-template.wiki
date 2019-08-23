@@ -11,4 +11,6 @@
   * [Theme](https://github.com/thiagorossener/jekflix-template/wiki/settings#theme)
   * [Posts](https://github.com/thiagorossener/jekflix-template/wiki/settings#posts)
   * [Advanced](https://github.com/thiagorossener/jekflix-template/wiki/settings#advanced)
-* [Post Front Matter](https://github.com/thiagorossener/jekflix-template/wiki/post)
+* [Post](https://github.com/thiagorossener/jekflix-template/wiki/post)
+  * [Creating a post](https://github.com/thiagorossener/jekflix-template/wiki/post#creating-a-post)
+  * [Front Matter properties](https://github.com/thiagorossener/jekflix-template/wiki/post#front-matter-properties)
