@@ -1,4 +1,4 @@
-_Jekflix Template 2.0_ comes with new features to help you create/edit/share content and provide a nice experience for visitors.
+_Jekflix Template 2.0_ comes with new features to help you create/edit/share content and provide a nice experience for your visitors.
 
 - [Live Search](https://github.com/thiagorossener/jekflix-template/wiki/Features#live-search)
 - [Estimated Reading Time](https://github.com/thiagorossener/jekflix-template/wiki/Features#estimated-reading-time)
