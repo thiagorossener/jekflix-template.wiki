@@ -2,7 +2,7 @@ Customize your website theme colors, layout, titles and more. The settings files
 
 # Site
 
-The general settings can be found in the `src/yml/site.yml` file (add link here).
+The general settings can be found in the `src/yml/site.yml` [file](https://github.com/thiagorossener/jekflix-template/blob/master/src/yml/site.yml).
 
 #### `name`
 
@@ -126,7 +126,7 @@ paginate: 12
 
 # Social
 
-The social settings can be found in the `src/yml/social` file (add link here). Social media icons appear in the footer of every page.
+The social settings can be found in the `src/yml/social.yml` [file](https://github.com/thiagorossener/jekflix-template/blob/master/src/yml/social.yml). Social media icons appear in the footer of every page.
 
 #### `github_username`
 
@@ -196,7 +196,7 @@ medium_username: medium_username
 
 # Theme
 
-The theme settings can be found in the `src/yml/theme.yml` file (add link here).
+The theme settings can be found in the `src/yml/theme.yml` [file](https://github.com/thiagorossener/jekflix-template/blob/master/src/yml/theme.yml).
 
 #### `themeColor`
 
@@ -255,7 +255,7 @@ texts: "#333333"
 
 # Posts
 
-The posts settings can be found in the `src/yml/posts.yml` file (add link here).
+The posts settings can be found in the `src/yml/posts.yml` [file](https://github.com/thiagorossener/jekflix-template/blob/master/src/yml/posts.yml).
 
 #### `show_time_bar`
 
@@ -322,7 +322,7 @@ two_columns_layout: false
 
 # Advanced
 
-The advanced settings can be found in the `src/yml/advanced.yml` file (add link here).
+The advanced settings can be found in the `src/yml/advanced.yml` [file](https://github.com/thiagorossener/jekflix-template/blob/master/src/yml/advanced.yml).
 
 #### `baseurl`
 
