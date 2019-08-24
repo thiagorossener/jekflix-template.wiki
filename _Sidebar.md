@@ -1,4 +1,4 @@
-* [Home](https://github.com/thiagorossener>/jekflix-template/wiki)
+* [Home](https://github.com/thiagorossener/jekflix-template/wiki)
 * [Features](https://github.com/thiagorossener/jekflix-template/wiki/features)
 * [Setup](https://github.com/thiagorossener/jekflix-template/wiki/setup)
   * [Environment](https://github.com/thiagorossener/jekflix-template/wiki/setup#environment)
