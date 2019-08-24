@@ -14,4 +14,15 @@ That's it. Every time you push a new commit, your project will build and deploy.
 
 # Integrate with Netlify CMS
 
-(explain here about Identity)
+Once you have deployed your website with Netlify successfully, follow the [Enable Identity and Git Gateway](https://www.netlifycms.org/docs/add-to-your-site/#enable-identity-and-git-gateway) walkthrough to be able to access your website CMS.
+
+Some important things to keep in mind:
+
+1. Access your CMS locally through `localhost:3000/admin` or `yourdomain.com/admin`
+1. The available CMS data is **always** pulled in from your repo. Which means, even if you are working locally, the CMS won't get local changes till you push them into GitHub.
+1. Every change *published* through CMS will be automatically deployed to production, so be careful with what you publish.
+1. The CMS allows you to save data as *draft* though, so it won't go to production till you publish the changes 🙂
+
+---
+
+Is that documentation missing something? Isn't it clear? Help me improve it by filing a [Github issue](https://github.com/thiagorossener/jekflix-template/issues/new).
