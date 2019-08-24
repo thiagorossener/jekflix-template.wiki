@@ -22,7 +22,3 @@ Some important things to keep in mind:
 1. The available CMS data is **always** pulled in from your repo. Which means, even if you are working locally, the CMS won't get local changes till you push them into GitHub.
 1. Every change *published* through CMS will be automatically deployed to production, so be careful with what you publish.
 1. The CMS allows you to save data as *draft* though, so it won't go to production till you publish the changes 🙂
-
----
-
-Is that documentation missing something? Isn't it clear enough? Help me improve it by filing a [Github issue](https://github.com/thiagorossener/jekflix-template/issues/new).
