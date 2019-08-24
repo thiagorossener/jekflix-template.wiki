@@ -1,4 +1,4 @@
-The website settings can be found in the `src/yml`.
+Customize your website theme colors, layout, titles and more. The settings files can be found in `src/yml`.
 
 # Site
 
