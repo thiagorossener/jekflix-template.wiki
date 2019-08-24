@@ -184,9 +184,9 @@ This feature is supposed to be similar to the Netflix recommendation when you fi
 
 The newest addition to the Jekflix Template 2.0 is the Netlify CMS integration.
 
-If you deploy your blog into [Netlify](https://www.netlify.com) and go through [some steps](https://www.netlifycms.org/docs/add-to-your-site/#enable-identity-and-git-gateway), you will be able to create/edit posts using an editor, access a workflow panel and change every aspect of your blog with some clicks.
+With Netlify CMS you will be able to create/edit posts using an editor, access a workflow panel and change every aspect of your blog with some clicks.
 
-To access the Netlify CMS, just go to `yourdomain.com/admin`.
+To use the Netlify CMS, you need to go through some steps first. See the [docs](https://github.com/thiagorossener/jekflix-template/wiki/Netlify-CMS) for more info.
 
 Here are some screenshots:
 
