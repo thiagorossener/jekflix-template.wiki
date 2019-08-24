@@ -22,3 +22,15 @@ Some important things to keep in mind:
 1. The available CMS data is **always** pulled in from your repo. Which means, even if you are working locally, the CMS won't get local changes till you push them into GitHub.
 1. Every change *published* through CMS will be automatically deployed to production, so be careful with what you publish.
 1. The CMS allows you to save data as *draft* though, so it won't go to production till you publish the changes 🙂
+
+See some CMS screenshots:
+
+![Netlify CMS post list screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566479287/netlify-page-1_a0qezm.jpg)
+
+![Netlify CMS post edition screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566479287/netlify-page-2_aupygb.jpg)
+
+![Netlify CMS workflow screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566479287/netlify-page-3_bj5sks.jpg)
+
+![Netlify CMS site settings screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566479287/netlify-page-4_ycfqdp.jpg)
+
+![Netlify CMS theme settings screenshot](https://res.cloudinary.com/dm7h7e8xj/image/upload/v1566479287/netlify-page-5_k6dan9.jpg)
