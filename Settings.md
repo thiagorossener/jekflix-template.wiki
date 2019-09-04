@@ -204,6 +204,8 @@ Type: *hexadecimal*
 
 Default: ![#ff0a16](https://placehold.it/15/ff0a16/000000?text=+) `#FF0A16`
 
+Color used in links, icons and some custom elements.
+
 ```yaml
 # theme.yml
 themeColor: "#ff0a16"
@@ -214,6 +216,8 @@ themeColor: "#ff0a16"
 Type: *hexadecimal*
 
 Default: ![#141414](https://placehold.it/15/141414/000000?text=+) `#141414`
+
+Color used in dark backgrounds and some texts.
 
 ```yaml
 # theme.yml
@@ -226,6 +230,8 @@ Type: *hexadecimal*
 
 Default: ![#ffffff](https://placehold.it/15/ffffff/000000?text=+) `#FFFFFF`
 
+Color used in light backgrounds and as contrast to dark backgrounds.
+
 ```yaml
 # theme.yml
 accentDark: "#ffffff"
@@ -237,6 +243,8 @@ Type: *hexadecimal*
 
 Default: ![#f2f2f2](https://placehold.it/15/f2f2f2/000000?text=+) `#F2F2F2`
 
+Color used in borders, contrast to light backgrounds, some links and subtitles.
+
 ```yaml
 # theme.yml
 lightGray: "#f2f2f2"
@@ -247,6 +255,8 @@ lightGray: "#f2f2f2"
 Type: *hexadecimal*
 
 Default: ![#333333](https://placehold.it/15/333333/000000?text=+) `#333333`
+
+Color used in texts overall.
 
 ```yaml
 # theme.yml
