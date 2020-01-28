@@ -8,6 +8,12 @@ Then install Jekyll:
 $ gem install jekyll
 ```
 
+And install Gulp client:
+
+```
+$ npm install gulp-cli -g
+```
+
 # Installing template
 
 1. Fork the [Jekflix Template](https://github.com/thiagorossener/jekflix-template/fork)
@@ -23,11 +29,15 @@ $ cd path/to/jekyll-template
 ```
 $ npm install
 ```
-5. Build Jekyll:
+5. Install Ruby dependencies:
+```
+$ bundle install
+```
+6. Build Jekyll:
 ```
 $ bundle exec jekyll build
 ```
-6. Then run Gulp:
+7. Then run Gulp:
 ```
 $ gulp
 ```
