@@ -1,6 +1,6 @@
 # Creating a post
 
-You can create posts manually or use the `initpost.sh` script to generate new posts automatically.
+You can use the `initpost.sh` script to generate new posts when you clone the repo (the script isn't available in the `gem`).
 
 To do so, in your project directory, just run:
 
