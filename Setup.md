@@ -53,4 +53,4 @@ $ gulp
 
 *Jekflix Template* allows you to personalize your site with several settings. See the [docs](https://github.com/thiagorossener/jekflix-template/wiki/settings) for more details.
 
-For advanced theme customization, check the directory `src/styl` for Stylus files.
+For advanced theme customization, check the directory `_sass` for style files.
