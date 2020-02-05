@@ -4,6 +4,8 @@ Customize your website theme colors, layout, titles and more. The settings files
 
 The general settings can be found in [`src/yml/site.yml`](https://github.com/thiagorossener/jekflix-template/blob/master/src/yml/site.yml).
 
+> **IMPORTANT:** Only when cloning the repo. If you're using the `gem`, modify those properties in your `_config.yml`.
+
 #### `name`
 
 Type: *string*
@@ -128,6 +130,8 @@ paginate: 12
 
 The social settings can be found in [`src/yml/social.yml`](https://github.com/thiagorossener/jekflix-template/blob/master/src/yml/social.yml). Social media icons appear in the footer of every page.
 
+> **IMPORTANT:** Only when cloning the repo. If you're using the `gem`, modify those properties in your `_config.yml`.
+
 #### `github_username`
 
 Type: *string*
@@ -197,6 +201,8 @@ medium_username: medium_username
 # Theme
 
 The theme settings are in [`src/yml/theme.yml`](https://github.com/thiagorossener/jekflix-template/blob/master/src/yml/theme.yml). You just need to change this file and run `gulp build`.
+
+> **IMPORTANT:** Only when cloning the repo. If you're using the `gem`, follow [these instructions](https://github.com/thiagorossener/jekflix-template#theme-colors).
 
 ### GitHub pages
 
@@ -273,6 +279,8 @@ texts: "#333333"
 
 The posts settings can be found in [`src/yml/posts.yml`](https://github.com/thiagorossener/jekflix-template/blob/master/src/yml/posts.yml).
 
+> **IMPORTANT:** Only when cloning the repo. If you're using the `gem`, modify those properties in your `_config.yml`.
+
 #### `show_time_bar`
 
 Type: *boolean*
@@ -339,6 +347,8 @@ two_columns_layout: false
 # Advanced
 
 The advanced settings can be found in [`src/yml/advanced.yml`](https://github.com/thiagorossener/jekflix-template/blob/master/src/yml/advanced.yml).
+
+> **IMPORTANT:** Only when cloning the repo. If you're using the `gem`, modify those properties in your `_config.yml`.
 
 #### `baseurl`
 
