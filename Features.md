@@ -21,6 +21,8 @@ _Jekflix_ comes with features to help you create/edit/share content and provide 
 - ["Before you go" modal](https://github.com/thiagorossener/jekflix-template/wiki/Features#before-you-go-modal) *(optional)*
 - [Post recommendation](https://github.com/thiagorossener/jekflix-template/wiki/Features#post-recommendation)
 - [Netlify CMS ready](https://github.com/thiagorossener/jekflix-template/wiki/Features#netlify-cms-ready)
+- [Translations](https://github.com/thiagorossener/jekflix-template/wiki/setup#translations)
+- [Math Expressions](https://github.com/thiagorossener/jekflix-template/wiki/Features#math-expressions) *(optional)*
 
 ## Live Search
 
@@ -180,9 +182,22 @@ By default, all posts show a post recommendation when visitor reaches the end of
 
 This feature is supposed to be similar to the Netflix recommendation when you finish a movie or serie episode.
 
+## Math Expressions
+
+*(Optional)*
+
+*Jekflix Template 3.1.0* now supports math expressions through [MathJax](https://www.mathjax.org/) library, thanks to **[@XieGuochao](https://github.com/XieGuochao)**.
+
+You only need 2 steps:
+
+1. Set `math: true` for a post.
+2. Adopt the _MathJax_'s grammar for $\LaTeX$.
+
+For example, `$\sum_{i=1}{10} = 55$` will be rendered as <img src="https://res.cloudinary.com/dm7h7e8xj/image/upload/c_scale,q_78,w_270/v1585835744/Screen_Shot_2020-04-02_at_10.55.24_uafb07.jpg" width="135">.
+
 ## Netlify CMS ready
 
-The newest addition to the Jekflix Template 2.0 is the Netlify CMS integration.
+The newest addition to the *Jekflix Template 2.0.0* is the Netlify CMS integration.
 
 With Netlify CMS you will be able to create/edit posts using an editor, access a workflow panel and change every aspect of your blog with some clicks.
 
