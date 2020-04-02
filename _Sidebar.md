@@ -5,6 +5,7 @@
   * [Installing template](https://github.com/thiagorossener/jekflix-template/wiki/setup#installing-template)
   * [Running local](https://github.com/thiagorossener/jekflix-template/wiki/setup#running-local)
   * [Customization](https://github.com/thiagorossener/jekflix-template/wiki/setup#customization)
+  * [Translations](https://github.com/thiagorossener/jekflix-template/wiki/setup#translations)
 * [Settings](https://github.com/thiagorossener/jekflix-template/wiki/settings)
   * [Site](https://github.com/thiagorossener/jekflix-template/wiki/settings#site)
   * [Social](https://github.com/thiagorossener/jekflix-template/wiki/settings#social)
