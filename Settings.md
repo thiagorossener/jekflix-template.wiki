@@ -67,13 +67,32 @@ tags:
 
 Type: *string*
 
-The email is used for the Contact page. Leave it blank in case you don't want a Contact page.
+The email is used for the Contact page with legacy [Formspree](https://formspree.io/) forms.
+
+Leaving this and `formspree_form_id` blank won't show a Contact page.
+
+> **Warning:** This will become obsolete in v4
 
 Example:
 
 ```yaml
 # site.yml
 email: youremail@xyz.com
+```
+
+#### `formspree_form_id `
+
+Type: *string*
+
+The [Formspree](https://formspree.io/) ID is used in Contact page.
+
+Leaving this and `email` blank won't show a Contact page.
+
+Example:
+
+```yaml
+# site.yml
+formspree_form_id: your_formspree_form_id
 ```
 
 #### `disqus_username`
